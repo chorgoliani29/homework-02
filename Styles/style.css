@@ -1,0 +1,37 @@
+.head {
+  text-align: center;
+}
+
+.photo {
+  text-align: center;
+}
+
+.profilephoto {
+  border-radius: 50%;
+  width: 150px;
+  height: 120px;
+}
+
+.name {
+  text-align: center;
+}
+
+.box1 {
+  background-color: aqua;
+}
+
+.box2 {
+  background-color: aqua;
+}
+
+.shop {
+  background-color: yellow;
+}
+
+.local {
+  background-color: yellow;
+}
+
+.box3 {
+  background-color: aqua;
+}
